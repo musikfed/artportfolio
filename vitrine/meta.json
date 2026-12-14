@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "artportfolio",
+  "title": "ArtPortfolio",
+  "version": "—",
+  "description": "Персональное портфолио по направлениям: - дизайн карточек товаров и инфографика; - контент-дизайн и структурированные описания; - предметная визуализация и 3D-концепции.",
+  "subtitle": "Фёдор Герасимов",
+  "tags": [
+    "HTML"
+  ],
+  "visibility": "public",
+  "publication": "publish_on_merge",
+  "public_private_approved": false,
+  "display_mode": "diagram",
+  "status": "Черновик — ожидает проверки",
+  "repo_url": "https://github.com/musikfed/artportfolio",
+  "screenshots": [],
+  "cover": "vitrine/generated/cover.svg",
+  "cover_type": "schematic-not-screenshot",
+  "screenshot_source": "not-available"
+}
